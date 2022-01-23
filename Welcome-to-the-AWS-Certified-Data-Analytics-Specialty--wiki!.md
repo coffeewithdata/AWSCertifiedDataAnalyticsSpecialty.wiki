@@ -1,5 +1,3 @@
-Welcome to the AWS Certified Data Analytics Specialty  wiki!
-
 
 Steps for success : 
 
