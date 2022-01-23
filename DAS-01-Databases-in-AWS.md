@@ -9,7 +9,7 @@
 
 1. Relational   Database Engine  : 
 
-     It support ROW and Column oriented storage. Row oriented database userd for OTP like system
+     It support ROW and Column oriented storage. Row oriented database userd for OTP like system and Column oriented databases userd for OLAP like system
 
      1. Row oriented databases are ==>  Aurora, Mysql,Mariadb, postgreSQL, Oracle,SQL server , 
      2. Column oriented databases are  ==> Aurora,postgresql, oracle, REDSHIFT
