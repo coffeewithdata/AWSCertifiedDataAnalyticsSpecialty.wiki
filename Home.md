@@ -13,5 +13,5 @@ https://medium.com/globant/the-4-steps-program-to-get-the-aws-data-analytics-cer
 
 
 1. S3
-2. Databases in AWS 
+2. [Data Bases in AWS](https://github.com/coffeewithdata/AWSCertifiedDataAnalyticsSpecialty/wiki/DAS-01-Databases-in-AWS)
  
