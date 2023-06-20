@@ -1,4 +1,5 @@
-# Data Collection
+# Data Collection 
+This will be input data flow to AWS
 
 ## Real time data collection 
 1. Kinesis Data Stream (KDS)
