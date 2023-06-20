@@ -13,12 +13,9 @@ https://medium.com/globant/the-4-steps-program-to-get-the-aws-data-analytics-cer
 Topics
 1.  Data Collection  with MSK and  Kinesis
 1. Storage :( S3 and Dynomo DB)
-1. Processing ( Lambda, Glue, Lake Formation,EMR with big data tolls)
+1. Processing ( Lambda, Glue, Lake Formation,EMR with big data tools)
 1. Data Analysis Using Open Search( renamed elastic search), Athena and Redshift
 1. Visualisation  using AWS quicksight
 1. Security with KMS
-
-
-1. S3
-2. [Data Bases in AWS](https://github.com/coffeewithdata/AWSCertifiedDataAnalyticsSpecialty/wiki/DAS-01-Databases-in-AWS)
+1. [Data Bases in AWS](https://github.com/coffeewithdata/AWSCertifiedDataAnalyticsSpecialty/wiki/DAS-01-Databases-in-AWS)
  
