@@ -1,1 +1,15 @@
 # Data Collection
+
+## Real time data collection 
+1. Kinesis Data Stream (KDS)
+1. Simple Queue Service (SQS)
+1. Internet of Things ( IOT)
+
+## Near Real time 
+
+1. Kinesis Data Firehouse (KDF)
+1. Database Migration Service ( DMS)
+
+## Batch data collection 
+1. Snowball 
+1. Data pipeline
