@@ -11,7 +11,7 @@ Steps for  exam prep
 https://medium.com/globant/the-4-steps-program-to-get-the-aws-data-analytics-certification-2020-in-three-months-84733c00bb98
 
 Topics
-1.  Data Collection  with MSK and  Kinesis
+1.  Data Collection  with MSK and  Kinesis [Link](https://github.com/coffeewithdata/AWSCertifiedDataAnalyticsSpecialty/wiki/Data-Collection)
 1. Storage :( S3 and Dynomo DB)
 1. Processing ( Lambda, Glue, Lake Formation,EMR with big data tools)
 1. Data Analysis Using Open Search( renamed elastic search), Athena and Redshift
