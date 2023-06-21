@@ -14,3 +14,12 @@ This will be input data flow to AWS
 ## Batch data collection 
 1. Snowball 
 1. Data pipeline
+
+
+
+## Real time data collection 
+
+### Kinesis Data Stream (KDS) 
+
+
+KDS will have more than one shard ( like nodes in kafka).
